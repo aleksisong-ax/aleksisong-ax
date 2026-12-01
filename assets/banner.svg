@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Aleksis A. Ong — student in Cavite, Philippines, UTC+8.">
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0" stop-color="#FBFDFD"/>
+      <stop offset="0.38" stop-color="#C3CCD1"/>
+      <stop offset="0.52" stop-color="#8B979C"/>
+      <stop offset="0.66" stop-color="#FBFDFD"/>
+      <stop offset="1" stop-color="#8B979C"/>
+    </linearGradient>
+    <radialGradient id="fog" cx="0.5" cy="0.94" r="0.78">
+      <stop offset="0" stop-color="#0C3B26" stop-opacity="0.85"/>
+      <stop offset="0.42" stop-color="#0C3B26" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#0C3B26" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.65"/>
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="520" fill="#05070A"/>
+  <rect x="0" y="0" width="1200" height="520" fill="url(#fog)"/>
+  <path d="M120 520V330Q120 140 600 66Q1080 140 1080 330V520" fill="none" stroke="#0C3B26" stroke-width="5" opacity="0.3" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M120 520V330Q120 140 600 66Q1080 140 1080 330V520" fill="none" stroke="#0C3B26" stroke-width="1.6" opacity="0.55" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M168 520V336Q168 180 600 112Q1032 180 1032 336V520" fill="none" stroke="#0C3B26" stroke-width="3" opacity="0.22" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M168 520V336Q168 180 600 112Q1032 180 1032 336V520" fill="none" stroke="#0C3B26" stroke-width="1.2" opacity="0.4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M120 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M200 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M280 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M360 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M440 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M520 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M600 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M680 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M760 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M840 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M920 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M1000 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <path d="M1080 68V232" stroke="#0C3B26" stroke-width="1" opacity="0.12"/>
+  <rect x="0" y="0" width="1200" height="520" fill="url(#vignette)"/>
+  <text x="600" y="300" font-family="Georgia,'Times New Roman',Times,serif" font-size="84" fill="url(#silver)" font-weight="700" letter-spacing="8" text-anchor="middle">ALEKSIS A. ONG</text>
+  <path d="M480 338H720" fill="none" stroke="#7BE86B" stroke-width="9" opacity="0.1" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M480 338H720" fill="none" stroke="#7BE86B" stroke-width="3" opacity="0.3" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M480 338H720" fill="none" stroke="#7BE86B" stroke-width="1.3" opacity="0.95" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="600" y="414" font-family="ui-monospace,'SF Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="40" fill="#7BE86B" font-weight="700" letter-spacing="6" text-anchor="middle">CAVITE, PHILIPPINES · UTC+8</text>
+</svg>
