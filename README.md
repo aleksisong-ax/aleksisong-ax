@@ -36,7 +36,7 @@ Right now I'm working through TypeScript, Kotlin and Tailwind CSS.
 
 **Languages** — <img src="assets/logos/javascript.svg" width="15" height="15" alt=""> JavaScript · <img src="assets/logos/typescript.svg" width="15" height="15" alt=""> TypeScript · <img src="assets/logos/java.svg" width="15" height="15" alt=""> Java · <img src="assets/logos/python.svg" width="15" height="15" alt=""> Python · <img src="assets/logos/php.svg" width="15" height="15" alt=""> PHP · <img src="assets/logos/kotlin.svg" width="15" height="15" alt=""> Kotlin · <img src="assets/logos/sql.svg" width="15" height="15" alt=""> SQL
 
-**Frontend** — <img src="assets/logos/react.svg" width="15" height="15" alt=""> React · <img src="assets/logos/reactnative.svg" width="15" height="15" alt=""> React Native · <img src="assets/logos/tailwind.svg" width="15" height="15" alt=""> Tailwind CSS
+**Frontend** — <img src="assets/logos/react.svg" width="15" height="15" alt=""> React · <img src="assets/logos/reactnative.svg" width="15" height="15" alt=""> React Native · <img src="assets/logos/expo.svg" width="15" height="15" alt=""> Expo · <img src="assets/logos/tailwind.svg" width="15" height="15" alt=""> Tailwind CSS
 
 **Backend** — <img src="assets/logos/laravel.svg" width="15" height="15" alt=""> Laravel
 
