@@ -37,9 +37,11 @@ Most of what's here started as coursework — ITEC75A, DCIT26 — and some of it
 
 **Frontend** — <img src="assets/logos/react.svg" width="15" height="15" alt=""> React · <img src="assets/logos/reactnative.svg" width="15" height="15" alt=""> React Native · <img src="assets/logos/tailwind.svg" width="15" height="15" alt=""> Tailwind CSS
 
+**Backend** — <img src="assets/logos/laravel.svg" width="15" height="15" alt=""> Laravel
+
 **Databases** — <img src="assets/logos/mariadb.svg" width="15" height="15" alt=""> MariaDB · <img src="assets/logos/mongodb.svg" width="15" height="15" alt=""> MongoDB · <img src="assets/logos/phpmyadmin.svg" width="15" height="15" alt=""> phpMyAdmin
 
-**Environment** — <img src="assets/logos/xampp.svg" width="15" height="15" alt=""> XAMPP · <img src="assets/logos/wamp.svg" width="15" height="15" alt=""> WAMP · <img src="assets/logos/vercel.svg" width="15" height="15" alt=""> Vercel
+**Environment** — <img src="assets/logos/xampp.svg" width="15" height="15" alt=""> XAMPP · <img src="assets/logos/wamp.svg" width="15" height="15" alt=""> WAMP · <img src="assets/logos/vercel.svg" width="15" height="15" alt=""> Vercel · <img src="assets/logos/render.svg" width="15" height="15" alt=""> Render
 
 ### What I've built
 
