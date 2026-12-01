@@ -4,7 +4,7 @@
 
   The page is text with a few pictures in it: a statement plate, the board, and
   one small mark per technology in assets/logos/. The plate carries no name — the
-  profile sidebar already says who this is, so it says what he does instead.
+  profile sidebar already says who this is, so the plate is just a wordmark.
   Nothing is set as an image unless it is an image, so every word here can be
   selected, searched, translated and read aloud.
 
@@ -24,7 +24,7 @@
   build_assets.py and fetch_logos.py, both kept in the working copy, not here.
 -->
 
-<img src="assets/banner.svg" alt="I build the screen, then the API behind it." width="100%">
+<img src="assets/banner.svg" alt="BUZZZALRIGHTT" width="100%">
 
 I'm **Aleksis**, a student at **Cavite State University**. Most of what's here started as coursework — ITEC75A, DCIT26 — and some of it I kept working on afterwards.
 
